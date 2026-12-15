@@ -13,4 +13,4 @@ Sidorna har `noindex` och ska inte synas i sökmotorer.
 2. Lägg till appen i listan ovan.
 3. Ange adresserna i App Store Connect: `https://intunioab.github.io/policies/<app>/` som integritets-URL och `…/<app>/support/` som support-URL.
 
-Originaltexten ligger i appens eget repo. Ändras policyn där uppdateras sidan här, med nytt datum. Kontakt för apparna: app.support@intunio.se.
+Originaltexten ligger i appens eget repo. Ändras policyn där uppdateras sidan här, med nytt datum. Gemensam kontaktadress för nya appar: app.support@intunio.se (Svåra ord har ord.support@intunio.se).
