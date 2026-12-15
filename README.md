@@ -6,3 +6,11 @@ Integritetspolicyer för Intunios appar, publicerade med GitHub Pages. En mapp p
 - `pendla-gott/` – Pendla gött: integritetspolicy https://intunioab.github.io/policies/pendla-gott/ och support https://intunioab.github.io/policies/pendla-gott/support/
 
 Sidorna har `noindex` och ska inte synas i sökmotorer.
+
+## Ny app
+
+1. Kopiera en befintlig mapp till `<app>/` och byt texten i `index.html` och `support/index.html`. Behåll `noindex, nofollow`.
+2. Lägg till appen i listan ovan.
+3. Ange adresserna i App Store Connect: `https://intunioab.github.io/policies/<app>/` som integritets-URL och `…/<app>/support/` som support-URL.
+
+Originaltexten ligger i appens eget repo. Ändras policyn där uppdateras sidan här, med nytt datum. Kontakt för apparna: app.support@intunio.se.
